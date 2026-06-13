@@ -1,0 +1,33 @@
+# =========================
+# .NET Core / Blazor
+# =========================
+bin/
+obj/
+/packages/
+project.lock.json
+project.assets.json
+
+# =========================
+# JetBrains Rider
+# =========================
+.idea/
+riderModule.iml
+/_ReSharper.Caches/
+
+# =========================
+# VS Code
+# =========================
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# =========================
+# macOS & Env
+# =========================
+.DS_Store
+.env
+
+# =========================
+# Others
+# =========================
+brief.md
